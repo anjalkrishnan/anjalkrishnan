@@ -62,7 +62,7 @@ I'm **Anjal Krishnan KB**, Aspiring Data Analyst | Building Real-World Data Anal
 
 | **Project**      | **Description**                                                                                  |
 |-------------------|--------------------------------------------------------------------------------------------------|
-| **[Project 1](https://github.com/)**    | Short Description |
+| **[STOCK MARKET PREDICTION AND ANALYSIS](https://github.com/anjalkrishnan/STOCKEYE-Stock-Market-Prediction-and-Analysis)**    |Python-based web application that combines machine learning, technical analysis, and real-time financial data to provide accurate stock price predictions, market insights, and interactive visualizations|
 | **[Project 2](https://github.com/)**    | Short Description |
 | **[Project 3](https://github.com/)**    | Short Description | 
 
